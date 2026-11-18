@@ -4082,6 +4082,42 @@ export const ASSETS = [
     filetype: "other",
   },
   {
+    id: 247,
+    title: "F Logo Negro",
+    url: "https://www.fairmont-mayakoba.com/content/uploads/2026/11/f-logo-negro.jpg",
+    preview:
+      "https://www.fairmont-mayakoba.com/content/uploads/2026/11/f-logo-negro.jpg",
+    type: "logo",
+    filetype: "other",
+  },
+  {
+    id: 247,
+    title: "F Logo Gris Claro",
+    url: "https://www.fairmont-mayakoba.com/content/uploads/2026/11/f-logro-gris-claro.jpg",
+    preview:
+      "https://www.fairmont-mayakoba.com/content/uploads/2026/11/f-logro-gris-claro.jpg",
+    type: "logo",
+    filetype: "other",
+  },
+  {
+    id: 247,
+    title: "F Logo Gris Oscuro",
+    url: "https://www.fairmont-mayakoba.com/content/uploads/2026/11/f-logo-gris-oscuro.jpg",
+    preview:
+      "https://www.fairmont-mayakoba.com/content/uploads/2026/11/f-logo-gris-oscuro.jpg",
+    type: "logo",
+    filetype: "other",
+  },
+  {
+    id: 247,
+    title: "F Logo Blanco",
+    url: "https://www.fairmont-mayakoba.com/content/uploads/2026/11/f-logo-blanco.jpg",
+    preview:
+      "https://www.fairmont-mayakoba.com/content/uploads/2026/11/f-logo-blanco.jpg",
+    type: "logo",
+    filetype: "other",
+  },
+  {
     id: 347,
     title: "EH-4",
     url: "https://www.fairmont-mayakoba.com/content/uploads/2026/04/EH-4-scaled.jpg",
