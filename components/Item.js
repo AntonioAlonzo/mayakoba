@@ -48,10 +48,23 @@ function Item({ data }) {
           aria-label={`Descargar ${cleanTitle}`}
         >
           <IconButton
-            variant="filled"
-            className="rounded-full w-8 h-8 bg-blue-600 text-white shadow-md hover:bg-blue-700 hover:shadow-lg hover:scale-110 focus:ring-2 focus:ring-blue-300 transition-all duration-200"
+            variant="text"
+            className="rounded-full w-9 h-9 bg-transparent text-gray-900 shadow-none hover:bg-transparent hover:shadow-none active:bg-transparent focus:bg-transparent hover:text-blue-600 transition-colors duration-200"
           >
-            <i className="fas fa-download text-xs" />
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth={2.5}
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              className="w-5 h-5"
+            >
+              <path d="M12 3v12" />
+              <path d="M7 10l5 5 5-5" />
+              <path d="M5 21h14" />
+            </svg>
           </IconButton>
         </a>
       </div>
