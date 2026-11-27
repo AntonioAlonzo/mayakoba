@@ -40,8 +40,17 @@ function Item({ data }) {
             </span>
           )}
         </div>
-        <a href={data.url} target="_blank" className="flex-shrink-0">
-          <IconButton variant="text" className="rounded-full w-8 h-8">
+        <a
+          href={data.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="flex-shrink-0"
+          aria-label={`Descargar ${cleanTitle}`}
+        >
+          <IconButton
+            variant="filled"
+            className="rounded-full w-8 h-8 bg-blue-600 text-white shadow-md hover:bg-blue-700 hover:shadow-lg hover:scale-110 focus:ring-2 focus:ring-blue-300 transition-all duration-200"
+          >
             <i className="fas fa-download text-xs" />
           </IconButton>
         </a>
