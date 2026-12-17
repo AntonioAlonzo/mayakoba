@@ -1499,8 +1499,8 @@ export const ASSETS = [
   /* TAURO */
   {
     id: 215,
-    title: "Menu Tauro ESP 24/09/26",
-    url: "https://www.fairmont-mayakoba.com/content/uploads/2026/09/Menu_Tauro_ESP_24-Septiembre-2026.pdf",
+    title: "Menu Tauro ESP 21/11/26",
+    url: "https://www.fairmont-mayakoba.com/content/uploads/2026/12/Menu_Tauro_ESP_2026_211126.pdf",
     preview:
       "https://www.fairmont-mayakoba.com/content/uploads/2024/10/tauro.png",
     type: "menus",
@@ -1526,8 +1526,8 @@ export const ASSETS = [
   },
   {
     id: 221,
-    title: "Menu Tauro ENG 24/09/26",
-    url: "https://www.fairmont-mayakoba.com/content/uploads/2026/09/Menu_Tauro_ENG_24-Septiembre-2026.pdf",
+    title: "Menu Tauro ENG 21/11/26",
+    url: "https://www.fairmont-mayakoba.com/content/uploads/2026/12/Menu_Tauro_ENG_2026_211126.pdf",
     preview:
       "https://www.fairmont-mayakoba.com/content/uploads/2024/10/tauro.png",
     type: "menus",
