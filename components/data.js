@@ -1963,8 +1963,8 @@ export const ASSETS = [
   },
   {
     id: 260,
-    title: "Spa Experiences Menu ESP 20/03/26",
-    url: "https://www.fairmont-mayakoba.com/content/uploads/2026/03/Spa-Menu-2026-ESP-1-1.pdf",
+    title: "Spa Experiences Menu ESP 14/12/26",
+    url: "https://www.fairmont-mayakoba.com/content/uploads/2026/12/Spa-Menu-ESP-14DIC26.pdf",
     preview:
       "https://www.fairmont-mayakoba.com/content/uploads/2024/12/spa-menu-preview.png",
     type: "spa",
@@ -1972,8 +1972,8 @@ export const ASSETS = [
   },
   {
     id: 261,
-    title: "Spa Experiences Menu ENG 19/03/26",
-    url: "https://www.fairmont-mayakoba.com/content/uploads/2026/03/Spa-Menu-2026-ING-1.pdf",
+    title: "Spa Experiences Menu ENG 14/12/26",
+    url: "https://www.fairmont-mayakoba.com/content/uploads/2026/12/Spa-Menu-ING-14DIC26.pdf",
     preview:
       "https://www.fairmont-mayakoba.com/content/uploads/2024/12/spa-menu-preview.png",
     type: "spa",
@@ -1981,8 +1981,8 @@ export const ASSETS = [
   },
   {
     id: 262,
-    title: "Spa Price List ESP USD 27/11/26",
-    url: "https://www.fairmont-mayakoba.com/content/uploads/2026/11/Spa-Price-List-2026-ESP-27NOV26_USD.pdf",
+    title: "Spa Price List ESP USD 14/12/26",
+    url: "https://www.fairmont-mayakoba.com/content/uploads/2026/12/Spa-Price-List-ESP-14DIC26.pdf",
     preview:
       "https://www.fairmont-mayakoba.com/content/uploads/2024/12/spa-pricelist-preview.png",
     type: "spa",
@@ -1990,8 +1990,8 @@ export const ASSETS = [
   },
   {
     id: 263,
-    title: "Spa Price List ENG USD 27/11/26",
-    url: "https://www.fairmont-mayakoba.com/content/uploads/2026/11/Spa-Price-List-2026-ING-27NOV26_USD.pdf",
+    title: "Spa Price List ENG USD 14/12/26",
+    url: "https://www.fairmont-mayakoba.com/content/uploads/2026/12/Spa-Price-List-ING-14DIC26.pdf",
     preview:
       "https://www.fairmont-mayakoba.com/content/uploads/2024/12/spa-pricelist-preview.png",
     type: "spa",
@@ -1999,8 +1999,8 @@ export const ASSETS = [
   },
   {
     id: 263,
-    title: "Spa Price List ESP MXN 27/11/26",
-    url: "https://www.fairmont-mayakoba.com/content/uploads/2026/11/Spa-Price-List-2026-ESP-27NOV26_MXN.pdf",
+    title: "Spa Price List ESP MXN 02/12/26",
+    url: "https://www.fairmont-mayakoba.com/content/uploads/2026/12/Spa-Price-List-2026-ESP-02DIC26-1.pdf",
     preview:
       "https://www.fairmont-mayakoba.com/content/uploads/2024/12/spa-pricelist-preview.png",
     type: "spa",
@@ -2008,8 +2008,8 @@ export const ASSETS = [
   },
   {
     id: 263,
-    title: "Spa Price List ENG MXN 27/11/26",
-    url: "https://www.fairmont-mayakoba.com/content/uploads/2026/11/Spa-Price-List-2026-ING-27NOV26_MXN.pdf",
+    title: "Spa Price List ENG MXN 02/12/26",
+    url: "https://www.fairmont-mayakoba.com/content/uploads/2026/12/Spa-Price-List-2026-ING-02DIC26.pdf",
     preview:
       "https://www.fairmont-mayakoba.com/content/uploads/2024/12/spa-pricelist-preview.png",
     type: "spa",
